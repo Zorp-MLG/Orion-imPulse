@@ -2,7 +2,7 @@
 
 # What is ImPulse?
 
-Its an C with duel microcontrollers, an STM32 and ESP32 talking thru UART(tx rx).
+Its an oscilloscope with duel microcontrollers, an STM32 and ESP32 talking thru UART(tx rx).
 
 The STM32 does the main things like analog front, and the ESP32 does bluetooth/wifi/Controls the two screens.
 
